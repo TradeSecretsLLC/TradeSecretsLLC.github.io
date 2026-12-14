@@ -1,0 +1,5 @@
+Contact: mailto:tradesecretstechnologiesllc@gmail.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en
+Canonical: https://tradesecretstechnologies.com/.well-known/security.txt
+Canonical: https://www.tradesecretstechnologies.com/.well-known/security.txt
